@@ -1,0 +1,12 @@
+# BTC Tomorrow — One-Line Call
+
+A stdlib-only Python program that outputs one sentence (140 characters):
+an exact BTC/USD closing price call for tomorrow with its catalyst.
+
+Run:
+
+    python3 main.py
+
+It prints the sentence and writes it to `$ENTRY_OUT` when that variable is
+set, otherwise to `output.txt` in the working directory. No network access,
+no dependencies, deterministic output.
