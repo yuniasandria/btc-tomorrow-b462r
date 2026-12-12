@@ -10,3 +10,13 @@ Run:
 It prints the sentence and writes it to `$ENTRY_OUT` when that variable is
 set, otherwise to `output.txt` in the working directory. No network access,
 no dependencies, deterministic output.
+
+## Make.fun bounty
+
+[![Make.fun bounty](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
+
+![Rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/yuniasandria/btc-tomorrow-b462r/rank.svg)
+
+![Reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/yuniasandria/btc-tomorrow-b462r/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
